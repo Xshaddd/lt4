@@ -12,6 +12,5 @@ open class Animal(
         age?.let {
             if (age!! < 0) throw IllegalArgumentException("Age can't be negative.")
         }
-
     }
 }

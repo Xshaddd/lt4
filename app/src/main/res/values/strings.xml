@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">LT3</string>
+    <string name="addrecord_species">Species</string>
+    <string name="addrecord_name">Name</string>
+    <string name="addrecord_label">Add record</string>
+    <string name="addrecord_age">Age</string>
+    <string name="addrecord_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="addrecord_add">Add</string>
+    <string name="removerecord_label">Remove record</string>
+    <string name="showrecords_label">Saved records:</string>
+    <string name="removerecords_on_empty">Repository is empty. Add more to remove any records.</string>
 </resources>
